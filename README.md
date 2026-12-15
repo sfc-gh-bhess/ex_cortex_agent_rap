@@ -1,4 +1,4 @@
-# Cortex Agents with Row Access Policies and React
+# Cortex Agents with Row Access Policies and React 
 
 This repo shows an example React application of how to use Cortex Agents with multi-tenant data. We use
 Row Access Policies (RAP) based on a session variable to only show the appropriate data to the application
